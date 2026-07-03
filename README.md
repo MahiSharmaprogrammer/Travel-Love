@@ -196,21 +196,7 @@ The website is designed to work across multiple devices:
 
 ---
 
-# 📷 Screenshots
 
-## Home Page
-
-(Add your homepage screenshot here)
-
-## Destinations Section
-
-(Add screenshot)
-
-## Packages Section
-
-(Add screenshot)
-
----
 
 # 🛠️ Installation
 
@@ -229,10 +215,10 @@ cd Travel-Love
 Open the project
 
 ```bash
-index.html
+clone.html
 ```
 
-or simply open **index.html** in your browser.
+or simply open **clone.html** in your browser.
 
 ---
 
@@ -260,7 +246,7 @@ GitHub:
 https://github.com/MahiSharmaprogrammer
 
 LinkedIn:
-(Add your LinkedIn profile)
+https://www.linkedin.com/in/mahi-sharma-989aa8381/
 
 ---
 
